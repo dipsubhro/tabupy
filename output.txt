@@ -1,0 +1,53 @@
+Tabu Search Benchmark Results
+==============================
+
+--- sphere ---
+Elapsed Time: 0.8070 seconds
+Best Solution Found: [ 0.0003 -0.      0.0001  0.     -0.0002]
+Best Fitness Found: 0.000000
+
+--- ackley ---
+Elapsed Time: 1.1790 seconds
+Best Solution Found: [ 32.     -26.9996  21.9998  21.9988  13.0007]
+Best Fitness Found: 19.836783
+
+--- rastrigin ---
+Elapsed Time: 1.0344 seconds
+Best Solution Found: [ 3.9796 -2.9848 -3.9797  2.9847 -3.9798]
+Best Fitness Found: 65.666945
+
+--- rosenbrock ---
+Elapsed Time: 1.0922 seconds
+Best Solution Found: [0.9925 0.9849 0.9696 0.9392 0.8816]
+Best Fitness Found: 0.005024
+
+--- griewank ---
+Elapsed Time: 1.1058 seconds
+Best Solution Found: [  25.1136   62.1414  228.1859 -112.8556   42.0175]
+Best Fitness Found: 17.796246
+
+--- schwefel ---
+Elapsed Time: 0.8883 seconds
+Best Solution Found: [-124.832   -25.8891 -500.       65.5418  203.8081]
+Best Fitness Found: 1501.888038
+
+--- levy ---
+Elapsed Time: 1.4953 seconds
+Best Solution Found: [ 3.7908 -4.2421 -8.2557  1.0013 -4.9302]
+Best Fitness Found: 10.476881
+
+--- michalewicz ---
+Elapsed Time: 1.0355 seconds
+Best Solution Found: [1.0838 1.5708 2.8621 1.1138 1.7205]
+Best Fitness Found: -3.158634
+
+--- zakharov ---
+Elapsed Time: 1.0723 seconds
+Best Solution Found: [ 0.0001 -0.0001 -0.      0.0004 -0.0003]
+Best Fitness Found: 0.000000
+
+--- dixon_price ---
+Elapsed Time: 1.0362 seconds
+Best Solution Found: [ 0.9997  0.7072  0.5944  0.5451 -0.5223]
+Best Fitness Found: 0.000002
+
